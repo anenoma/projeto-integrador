@@ -68,7 +68,6 @@ export default function FornecedorDetalhe() {
     );
   }
 
-  const cnpjFmt = String(fornecedor.cnpj || '').replace(/\D/g, '').padEnd(14, ' ');
   const telefone = fornecedor.telefone || '';
 
   return (
@@ -116,11 +115,6 @@ export default function FornecedorDetalhe() {
           </div>
         </div>
       </div>
-
-      {/* Opcional: link para ver produtos associados a este fornecedor (se tiver rota/endpoint) */}
-      {/* <div style={{ marginTop: 16 }}>
-        <Link className="btn" to={`/fornecedores/${fornecedor.id}/produtos`}>Ver produtos deste fornecedor</Link>
-      </div> */}
     </div>
   );
 }
